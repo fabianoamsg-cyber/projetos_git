@@ -2,4 +2,8 @@
     Vscode
     Frameworks
     IDE
+2. Linguagens de Programção
+    Javascript
+    Python
+    Ruby
     
